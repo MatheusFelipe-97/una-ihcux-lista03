@@ -20,3 +20,5 @@ Essas mensagens garantem que o usuário saiba exatamente o status do pedido em t
 ## Objetivo
 
 Melhorar a experiência do usuário, deixando o sistema mais claro e fácil de entender.
+
+<img width="492" height="248" alt="LISTA3FOTO" src="https://github.com/user-attachments/assets/93ae632a-0d50-4293-8b52-e19e667003ae" />
